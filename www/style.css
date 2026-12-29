@@ -1,3 +1,8 @@
+@font-face {
+    font-family: 'Orbitron';
+    src: url('fonts/Orbitron.ttf');
+    font-weight: 400 900;
+}
 .pointer:hover{
 	cursor: pointer;
 }
@@ -81,4 +86,14 @@
 #splashText {
     width:100%;
     font-size:2rem;
+}
+/* Hinweis zum Speichern unter den Firmennamen setzen, damit sich beide nicht überdecken */
+.navbar-header #autoSaveTimer {
+    position: absolute;
+    right: 10px;
+    top: auto;
+    bottom: 2px;
+    transform: none;
+    font-size: 10px !important;
+    line-height: 12px;
 }

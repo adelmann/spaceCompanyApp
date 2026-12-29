@@ -1,0 +1,11 @@
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/dunkel</item>
+        <item name="android:colorPrimary">@color/dunkel</item>
+        <item name="android:colorPrimaryDark">@color/dunkel</item>
+        <item name="android:navigationBarColor">@color/dunkel</item>
+        <item name="android:statusBarColor">@color/dunkel</item>
+    </style>
+    <color name="dunkel">#222222</color>
+    <color name="icon_bg">#FFFFFF</color>
+</resources>

@@ -147,7 +147,7 @@ var Game = (function() {
         data = legacySave(data);
 
         localStorage.setItem("save",JSON.stringify(data));
-        Game.notifyInfo('Game Saved', 'Your save data has been stored in localStorage on your computer');
+        Game.notifyInfo('Game Saved', 'Your save data has been stored in this app on your device');
         console.log('Game Saved');
 
         return data;
@@ -434,5 +434,9 @@ function onResume() {
 }
 
 function onPause() {
+    // Erst speichern, wenn der Spielstand geladen ist, sonst würde er leer überschrieben
+    if (Game.intervals["Fast Update"]) {
+        Game.save();
+    }
     SIDplayer.pause();
 }
