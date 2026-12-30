@@ -163,7 +163,7 @@ function convertPlasma(resourceName, notification){
 	}
 }
 
-$('input[type="checkbox"]').on('change', function() {
+$('input.autoEmc').on('change', function() {
 	$('input[class="autoEmc"]').not(this).prop('checked', false);
 	autoResource = this.id.substring(0,this.id.indexOf("Auto"));
 	if($(this).is(":checked") == false){

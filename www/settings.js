@@ -324,8 +324,8 @@ Game.settings = (function(){
     instance.updateTheme = function() {
         var element = $('#theme_css');
 
+        // Themes are gone, the touch interface brings its own look
         if(element.length === 0) {
-            console.warn("Theme CSS Element does not exist!");
             return;
         }
 

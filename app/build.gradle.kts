@@ -19,7 +19,11 @@ val spiel = tasks.register<SpielKopieren>("spielKopieren") {
     into("www") {
         from(rootProject.file("www")) {
             exclude("Gruntfile.js", "package.json", "oembed.json", "README.md", "loadScreenPicKong.png",
-                "js/kongregate_api.js", "js/index.js", "css/index.css")
+                "js/kongregate_api.js", "js/index.js", "css/index.css",
+                // Alte Oberfläche: liegt unsichtbar unter www/skin und braucht ihr Aussehen nicht mehr
+                "style.css", "styles/**", "img/**", "lib/*.css", "loadScreenPic.png", "whiteLogo.png",
+                "fonts/*.css", "fonts/lato*", "fonts/open-sans*", "fonts/raleway*", "fonts/ubuntu*",
+                "fonts/glyphicons*", "fonts/Orbitron*", "fonts/aspace*", "fonts/source-sans-pro-latin-300*")
         }
     }
 }
@@ -32,8 +36,8 @@ android {
         applicationId = "com.pixelpirates.spacecompany" // eigene neue App, vorher com.space.company
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.2.0"
+        versionCode = 2
+        versionName = "1.0.0"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

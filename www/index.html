@@ -2,13 +2,10 @@
 <html style="height:100%">
 	<head>
 		<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
-		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 		<title>Space Company</title>
 		<link href="SpaceCompanyFavicon.png" rel="shortcut icon" type="image/x-icon" />
-		<link href="styles/darkly-bootstrap.min.css" rel="stylesheet" type="text/css" id="theme_css"/>
-		<link href="lib/pnotify.custom.min.css" rel="stylesheet" type="text/css">
-		
-		<link href="style.css" rel="stylesheet">
+		<link href="skin/skin.css" rel="stylesheet">
 		
 		<script src='js/music.js'></script>
 
@@ -19,19 +16,13 @@
 		<meta property="og:description" content="Space Company is a science-fiction incremental game where you start from humble beginnings on Earth, working your way up to travelling between star systems and building Dyson Spheres and pretty much colonising the entire galaxy(ies?)">
 		<meta content="Space Company" property="og:site_name">
 		<meta property="og:image" content="https://sparticle999.github.io/SpaceCompany/SpaceCompanyFavicon.png">
-		<meta name="theme-color" content="#222222">
+		<meta name="theme-color" content="#10212b">
 	</head>
 	<body>
 		<div id="loadScreen">
-			<div id="staringstuff">
-				Space Company
-				<br>
-				<img id="loadLogo" src="whiteLogo.png">
-				<br>
-				<div id="splashText">
-					Reticulating Splines...
-				</div>
-			</div>
+			<svg viewBox="-26 -50 52 70" aria-hidden="true"><path d="M0-46c10 9 13 21 13 32v24h-26v-24c0-11 3-23 13-32z" fill="#f3ede0"/><path d="M0-46c10 9 13 21 13 32v24H0z" fill="#cfd6d2"/><path d="M0-46c5 4 8 9 10 15h-20c2-6 5-11 10-15z" fill="#e4694e"/><circle cy="-15" r="5.5" fill="#2b6d8c" stroke="#8aa5ae" stroke-width="2.4"/><path d="M-13-4-22 12v6l9-6zM13-4l9 16v6l-9-6z" fill="#e4694e"/><path d="M-7 10H7l3 6h-20z" fill="#5f7685"/></svg>
+			<h1>Space Company</h1>
+			<div id="splashText">Reticulating Splines...</div>
 		</div>
 		<script type="text/javascript" src="data/splashTextData.js"></script>
 		<div id="game" class="container-fluid hidden">
@@ -4023,8 +4014,7 @@
 									The Stargate Room
 								</h2>
 								<span>
-									The final floor, despite being the smallest of the three, appears to be the trophy room, displaying an imposing control panel and a large table.<br>
-									<strong>NB: The Wonder Tab will disappear after completing this wonder. Make sure all others are completed first.</strong>
+									The final floor, despite being the smallest of the three, appears to be the trophy room, displaying an imposing control panel and a large table.
 								</span>
 
 								<h3 class="default btn-link">
@@ -4140,7 +4130,7 @@
 											Uses
 										</h3>
 										<p>
-											This is where you can convert your energy and plasma into resources. <b>(Right click to go back X10)</b>
+											This is where you can convert your energy and plasma into resources. 
 											<hide class="autoEmcHide hidden"><br>With Auto Emc (unlocked with rebirth), when you can automate multiple, the order will be top to bottom (always Max).</hide>
 										</p>
 										<div class="row">
@@ -6329,4 +6319,8 @@
 	<script type="text/javascript" src="solarSystem.js"></script>
 	<script type="text/javascript" src="wonder.js"></script>
 	<script type="text/javascript" src="solCenter.js"></script>
+
+	<!-- Touch interface on top of the engine -->
+	<script type="text/javascript" src="skin/art.js"></script>
+	<script type="text/javascript" src="skin/skin.js"></script>
 </html>

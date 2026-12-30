@@ -14,6 +14,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
+import android.window.OnBackInvokedDispatcher;
 
 /** Hülle um das Spiel in assets/www. */
 public class MainActivity extends Activity {
@@ -25,9 +26,9 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(Color.rgb(0x22, 0x22, 0x22));
+        root.setBackgroundColor(Color.rgb(0x10, 0x21, 0x2b));
         web = new WebView(this);
-        web.setBackgroundColor(Color.rgb(0x22, 0x22, 0x22));
+        web.setBackgroundColor(Color.rgb(0x10, 0x21, 0x2b));
         root.addView(web, new FrameLayout.LayoutParams(-1, -1));
         setContentView(root);
 
@@ -65,6 +66,24 @@ public class MainActivity extends Activity {
             }
         });
         web.loadUrl(START);
+
+        // Ab Android 13 kommt die Zurück-Geste hier an, davor in onBackPressed
+        if (Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::back);
+        }
+    }
+
+    /** Erst Karten und Bereiche im Spiel schließen, dann die App verlassen. */
+    private void back() {
+        web.evaluateJavascript("window.skinBack ? skinBack() : false", r -> {
+            if (!"true".equals(r)) moveTaskToBack(true);
+        });
+    }
+
+    @Override
+    public void onBackPressed() {
+        back();
     }
 
     /** Ereignisse wie bei Cordova, das Spiel hört darauf (game.js). */

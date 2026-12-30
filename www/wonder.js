@@ -518,7 +518,9 @@ function rebuildStargate(){
 		}
 		newUnlock("interstellar");
 
-		Game.interstellar.getInterstellarData('stargate').unlocked = true;
-		Game.interstellar.getInterstellarData('stargate').displayNeedsUpdate = true;
+		['travel', 'military'].forEach(function(id){
+			Game.interstellar.getInterstellarData(id).unlocked = true;
+			Game.interstellar.getInterstellarData(id).displayNeedsUpdate = true;
+		});
 	}
 }

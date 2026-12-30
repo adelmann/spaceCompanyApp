@@ -404,7 +404,7 @@ var Game = (function() {
         console.debug("Loading Game");
         
         this.createInterval("Loading Animation", this.loadAnimation, 10);
-        this.createInterval("Loading", this.loadDelay, 2000);
+        this.createInterval("Loading", this.loadDelay, 700);
 
         this.update_frame(0);
     };
