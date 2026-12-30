@@ -214,9 +214,9 @@ Game.settings = (function(){
 
         $('#musicEnabled').change(function(){
             if ($(this).is(':checked')) {
-                SIDplayer.playcont();
+                GameMusic.play();
             } else {
-                SIDplayer.pause();
+                GameMusic.pause();
             }
             Game.settings.set('musicEnabled', $(this).is(':checked'));
             Game.save();

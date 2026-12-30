@@ -29,10 +29,10 @@ android {
     namespace = "com.space.company"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.space.company"
+        applicationId = "com.pixelpirates.spacecompany" // eigene neue App, vorher com.space.company
         minSdk = 24
         targetSdk = 36
-        versionCode = 102
+        versionCode = 1
         versionName = "0.2.0"
     }
     compileOptions {

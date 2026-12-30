@@ -1,0 +1,5 @@
+epics_c64.ogg ("Epics") and freddie_swamp.ogg ("Freddie the Spider Swamp Theme")
+Author: Skrjablin
+License: CC0 1.0 (public domain), https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://opengameart.org/content/6-genuinely-c64-soundtracks-released-as-public-domain-may-2017
+Checked: 2026-12-29

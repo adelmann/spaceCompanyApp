@@ -46,8 +46,6 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
-        // Das Spiel lädt seine Musik per XMLHttpRequest aus den eigenen Assets
-        s.setAllowFileAccessFromFileURLs(true);
         web.setWebChromeClient(new WebChromeClient());
         web.setWebViewClient(new WebViewClient() {
             @Override

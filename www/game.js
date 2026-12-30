@@ -171,9 +171,9 @@ var Game = (function() {
             this.settings.load(data);
 
             if (this.settings.entries.musicEnabled == true) {
-                SIDplayer.playcont();
+                GameMusic.play();
             } else {
-                SIDplayer.pause();
+                GameMusic.pause();
             }
 
             if(data != null && data.lastFixedUpdate && !isNaN(data.lastFixedUpdate)) {
@@ -414,9 +414,6 @@ var Game = (function() {
 
 window.onload = function(){
     document.addEventListener("deviceready", onDeviceReady, false);
-    SIDplayer = new jsSID(16384,0.0005);
-    SIDplayer.loadstart('music/Nemesis_the_Warlock.sid',0);
-    SIDplayer.pause();
     Game.start();
 };
 
@@ -427,9 +424,9 @@ function onDeviceReady() {
 
 function onResume() {
     if ($('#musicEnabled').is(':checked')) {
-        SIDplayer.playcont();
+        GameMusic.play();
     } else {
-        SIDplayer.pause();
+        GameMusic.pause();
     }
 }
 
@@ -438,5 +435,5 @@ function onPause() {
     if (Game.intervals["Fast Update"]) {
         Game.save();
     }
-    SIDplayer.pause();
+    GameMusic.pause();
 }
